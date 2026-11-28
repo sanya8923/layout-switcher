@@ -3,8 +3,6 @@
 A tiny open-source replacement for Punto Switcher on macOS. Tap **Option** once, and the last word you typed is
 retyped in the other keyboard layout (Russian ↔ English). The layout switches too. That is the whole program.
 
-[Русская версия ниже](#по-русски)
-
 - **No network.** The binary contains no networking code at all.
 - **Nothing is written to disk.** There are no logs and no history. The last word lives only in memory, up to 64 characters.
 - **No dependencies.** It is plain Swift and macOS system frameworks. Build it from source in a minute.
